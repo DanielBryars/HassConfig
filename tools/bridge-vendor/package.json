@@ -1,0 +1,8 @@
+{
+  "name": "bridge-vendor",
+  "private": true,
+  "type": "module",
+  "description": "Builds www/bridge/vendor from OpenBridge 1.0.1 (the last Apache-2.0 release; 2.x is AGPL).",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "@oicl/openbridge-webcomponents": "1.0.1", "esbuild": "0.24.2" }
+}

@@ -1,0 +1,3 @@
+NotoSans.ttf: Noto Sans, Copyright The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic).
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
+Shipped in @oicl/openbridge-webcomponents 1.0.1 (dist/NotoSans.ttf).
